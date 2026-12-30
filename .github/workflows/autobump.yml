@@ -2,15 +2,14 @@
 name: brew bump
 
 on:
-  workflow_dispatch:
-  # push:
-  #   branches:
-  #     - main
-  #   paths:
-  #     - .github/workflows/autobump.yml
-  # schedule:
-  #   # Every day at 2:35 UTC
-  #   - cron: 35 2 * * *
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/autobump.yml
+  schedule:
+    # Every day at 2:35 UTC
+    - cron: 35 2 * * *
 
 permissions: {}
 
