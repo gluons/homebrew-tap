@@ -1,0 +1,14 @@
+.github/workflows/tests.yml
+  h_fd41433461f86b 5-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ec5a513e043972773dd987911187608dd5cc84a2",
+  "prompts": {},
+  "humans": {
+    "h_fd41433461f86b": {
+      "author": "Saran Tanpituckpong <sarunta@gmail.com>"
+    }
+  }
+}
