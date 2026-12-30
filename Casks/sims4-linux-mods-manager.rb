@@ -1,7 +1,7 @@
 cask "sims4-linux-mods-manager" do
   on_linux do
-    version "0.0.1"
-    sha256 "71a44ef1e0e2205a1f1a5b9ba0a4146d2ce6b549e2c21045f6d5d6ad5b0f9c24"
+    version "0.0.2"
+    sha256 "64de2fcd5cbc4154928bb5391448f3ca7989603412920f28eaaba5985340f0e6"
   end
 
   url "https://dawn.wine/illuminator/the-sims-4-linux-mods-manager/releases/download/v#{version}/sims4-linux-mods-manager-#{version}-x86_64.AppImage"
