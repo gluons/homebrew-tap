@@ -1,0 +1,42 @@
+.editorconfig
+  h_fd41433461f86b 1-18
+Casks/sims4-linux-mods-manager.rb
+  h_fd41433461f86b 1-21
+.github/workflows/autobump.yml
+  h_fd41433461f86b 1-42
+README.md
+  s_39cc2ee7e0de3d::t_94c6d203829c5b 1-20
+.github/copilot-commit-message-instructions.md
+  h_fd41433461f86b 1-23
+.github/dependabot.yml
+  h_fd41433461f86b 1-10
+.github/workflows/publish.yml
+  h_fd41433461f86b 1-65
+.github/workflows/tests.yml
+  h_fd41433461f86b 1-82
+.gitignore
+  h_fd41433461f86b 1-54
+.vscode/settings.json
+  h_fd41433461f86b 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d3ea7ac3da0bb5a0e8f99489b92d4d731a5802ec",
+  "prompts": {},
+  "humans": {
+    "h_fd41433461f86b": {
+      "author": "Saran Tanpituckpong <sarunta@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_39cc2ee7e0de3d": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "1bf82924-eb7a-4321-bb5a-5f46d8e0262d",
+        "model": "unknown"
+      },
+      "human_author": "Saran Tanpituckpong <sarunta@gmail.com>"
+    }
+  }
+}
