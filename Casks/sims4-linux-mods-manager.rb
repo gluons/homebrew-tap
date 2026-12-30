@@ -4,7 +4,7 @@ cask "sims4-linux-mods-manager" do
 
   url "https://dawn.wine/illuminator/the-sims-4-linux-mods-manager/releases/download/v#{version}/sims4-linux-mods-manager-#{version}-x86_64.AppImage"
   name "Sims 4 Linux Mods Manager"
-  desc "The Sims 4 Mods Manager for Linux"
+  desc "Sims 4 Mods Manager for Linux"
   homepage "https://dawn.wine/illuminator/the-sims-4-linux-mods-manager"
 
   livecheck do
